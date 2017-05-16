@@ -1,0 +1,1 @@
+ffmpeg -pattern_type glob -i '*.png' -vcodec libx264 -r 30 -pix_fmt yuv420p out.mp4
